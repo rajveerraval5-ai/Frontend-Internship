@@ -69,3 +69,9 @@ button {
         grid-template-columns: 1fr;
     }
 }
+footer{
+    background-color: #252b48;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
