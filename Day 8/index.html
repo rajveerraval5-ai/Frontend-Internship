@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Student Management System</h1>
+        <p class="subtitle">Manage Student Records Easily</p>
+
+        <div class="form">
+            <input type="text" id="studentName" placeholder="Enter Student Name">
+
+            <input type="number" id="studentMarks" placeholder="Enter Marks (0-100)">
+
+            <button onclick="addStudent()">Add Student</button>
+        </div>
+
+        <div class="summary">
+            <div class="box">
+                <h3>Total Students</h3>
+                <h2 id="totalStudents">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Pass Students</h3>
+                <h2 id="passCount">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Fail Students</h3>
+                <h2 id="failCount">0</h2>
+            </div>
+        </div>
+
+        <h2>Student List</h2>
+
+        <div id="studentList"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

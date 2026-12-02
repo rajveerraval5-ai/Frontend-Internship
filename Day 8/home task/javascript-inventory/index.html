@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Product Inventory Management</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <h1>Product Inventory Management</h1>
+        <p>Manage your products easily</p>
+
+        <div class="form">
+            <input type="text" id="productName" placeholder="Product Name">
+
+            <input type="number" id="productPrice" placeholder="Price">
+
+            <input type="number" id="productQuantity" placeholder="Quantity">
+
+            <select id="productCategory">
+                <option value="">Select Category</option>
+                <option value="Electronics">Electronics</option>
+                <option value="Clothing">Clothing</option>
+                <option value="Food">Food</option>
+                <option value="Other">Other</option>
+            </select>
+
+            <button onclick="addProduct()">Add Product</button>
+        </div>
+
+        <input type="text" id="searchInput"
+            placeholder="Search product..."
+            oninput="searchProducts()">
+
+        <div class="summary">
+            <div class="box">
+                <h3>Total Products</h3>
+                <h2 id="totalProducts">0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Inventory Value</h3>
+                <h2 id="inventoryValue">₹0</h2>
+            </div>
+
+            <div class="box">
+                <h3>Low Stock</h3>
+                <h2 id="lowStock">0</h2>
+            </div>
+        </div>
+
+        <h2>Product List</h2>
+
+        <div id="productList"></div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
